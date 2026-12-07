@@ -197,6 +197,6 @@ jobs:
           done > "$RUNNER_TEMP/checksums.txt"
           scripts/release/render-formula.sh "$version" "$RUNNER_TEMP/checksums.txt" > "$RUNNER_TEMP/agentmailguard.rb"
       - name: Set up Homebrew
-        uses: Homebrew/actions/setup-homebrew@d482da0e602890d3160aade42e72c8556103bf04 # 2026.10.26.1
+        uses: Homebrew/actions/setup-homebrew@b4c226ae32acab42c7c2c0745ad224a1e9958022 # 2026.11.30.1
       - name: Check formula
         run: scripts/release/check-formula.sh "$RUNNER_TEMP/agentmailguard.rb"
